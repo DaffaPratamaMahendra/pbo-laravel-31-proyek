@@ -2,6 +2,7 @@
 
 namespace App\Services;
 
+use App\Domain\Tasks\TaskDeadline;
 use App\Models\Project;
 
 class ProjectHealthService
@@ -36,10 +37,15 @@ class ProjectHealthService
         }
 
         // Menghitung tugas yang sudah melewati deadline
-        $overdueTasks = $project->tasks()
-            ->whereDate('deadline', '<', $today)
-            ->where('status', '!=', 'completed')
-            ->count();
+$overdueTasks = $project->tasks()
+    ->where('status', '!=', 'completed')
+    ->get(['deadline'])
+    ->filter(function ($task) use ($today) {
+        $taskDeadline = new TaskDeadline($task->deadline);
+
+        return $taskDeadline->isOverdue($today);
+    })
+    ->count();
 
         // Menentukan kondisi kesehatan proyek
         if ($overdueTasks > 0) {

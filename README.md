@@ -1,66 +1,355 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# Sistem Manajemen Proyek
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+Aplikasi berbasis web untuk membantu pengelolaan proyek, anggota tim, tugas, prioritas, tenggat waktu, dan perkembangan pekerjaan. Aplikasi ini dikembangkan menggunakan framework Laravel dengan menerapkan konsep Pemrograman Berorientasi Objek (PBO).
 
-## About Laravel
+## Identitas Mahasiswa
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+| Keterangan | Informasi |
+|---|---|
+| Nama Mahasiswa | Daffa Pratama Mahendra |
+| NPM | 2025606601038 |
+| Mata Kuliah | Pemrograman Berorientasi Objek (PBO) |
+| Dosen Pengampu | Baskoro, M.T.I. |
+| Jenis Proyek | Tugas Besar Praktikum |
+| Nama Aplikasi | Sistem Manajemen Proyek |
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+## Teknologi yang Digunakan
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+- PHP 8.2.12
+- Laravel 12.77.0
+- MySQL
+- Bootstrap
+- HTML, CSS, dan JavaScript
+- PHPUnit untuk pengujian otomatis
+- Git dan GitHub untuk version control
 
-## Learning Laravel
+## Deskripsi Aplikasi
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+Sistem Manajemen Proyek merupakan aplikasi yang dirancang untuk membantu pengelolaan aktivitas proyek secara terstruktur.
 
-You may also try the [Laravel Bootcamp](https://bootcamp.laravel.com), where you will be guided through building a modern Laravel application from scratch.
+Aplikasi ini memiliki dua jenis pengguna, yaitu Admin dan User. Admin berperan sebagai pengelola proyek, tugas, dan anggota tim. User berperan sebagai anggota tim yang dapat melihat proyek yang diikuti, mengakses tugas yang diberikan kepadanya, memperbarui progres tugas, dan memberikan komentar.
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+Aplikasi juga menyediakan pemantauan progres, riwayat perubahan pekerjaan, serta laporan kondisi proyek berdasarkan perkembangan dan tenggat waktu.
 
-## Laravel Sponsors
+## Fitur Aplikasi
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+### 1. Autentikasi
+- Login pengguna.
+- Logout pengguna.
+- Pengelolaan sesi autentikasi.
 
-### Premium Partners
+### 2. Hak Akses Pengguna
+- Admin dapat mengelola proyek dan tugas.
+- User hanya dapat melihat proyek yang diikuti.
+- User hanya dapat mengakses tugas yang diberikan kepadanya.
+- Pembatasan akses berdasarkan peran pengguna.
 
-- **[Vehikl](https://vehikl.com/)**
-- **[Tighten Co.](https://tighten.co)**
-- **[WebReinvent](https://webreinvent.com/)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel/)**
-- **[Cyber-Duck](https://cyber-duck.co.uk)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Jump24](https://jump24.co.uk)**
-- **[Redberry](https://redberry.international/laravel/)**
-- **[Active Logic](https://activelogic.com)**
-- **[byte5](https://byte5.de)**
-- **[OP.GG](https://op.gg)**
+### 3. Dashboard
+- Menampilkan ringkasan proyek dan tugas.
+- Menampilkan informasi perkembangan proyek.
+- Menampilkan daftar proyek terbaru sesuai hak akses pengguna.
 
-## Contributing
+### 4. Manajemen Proyek
+- Menambah proyek.
+- Melihat daftar dan detail proyek.
+- Mengubah informasi proyek.
+- Menghapus proyek.
+- Mengatur informasi jadwal proyek.
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+### 5. Manajemen Anggota Tim
+- Menambahkan anggota ke proyek.
+- Menghapus anggota dari proyek.
+- Melihat daftar anggota proyek.
+- Mencegah penambahan anggota yang sama secara berulang.
 
-## Code of Conduct
+### 6. Manajemen Tugas
+- Menambah tugas.
+- Melihat detail tugas.
+- Mengubah informasi tugas.
+- Menghapus tugas.
+- Mengatur jenis dan prioritas tugas.
+- Mengatur tanggal mulai dan tenggat waktu.
+- Mencari serta memfilter tugas berdasarkan informasi tertentu.
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+### 7. Pemantauan Progres
+- Memperbarui progres tugas dalam rentang 0–100%.
+- Memperbarui status tugas berdasarkan progres.
+- Menyimpan riwayat perubahan progres.
+- Mencatat pengguna yang melakukan perubahan progres.
 
-## Security Vulnerabilities
+### 8. Komentar Tugas
+- Menambahkan komentar pada tugas.
+- Mengubah komentar milik sendiri.
+- Menghapus komentar milik sendiri.
+- Admin dapat mengelola komentar seluruh pengguna.
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+### 9. Laporan Proyek
+- Menghitung progres aktual proyek.
+- Menghitung progres yang diharapkan berdasarkan jadwal.
+- Menampilkan perbedaan progres aktual dan progres yang diharapkan.
+- Menghitung jumlah tugas yang terlambat.
+- Menentukan kondisi kesehatan proyek.
+- Menyediakan tampilan laporan yang dapat dicetak.
 
-## License
+### 10. Validasi dan Keamanan
+- Validasi data masukan.
+- Pembatasan akses berdasarkan peran.
+- Perlindungan terhadap akses proyek dan tugas yang tidak diizinkan.
+- Validasi progres tugas.
+- Pencatatan riwayat perubahan progres.
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+## Struktur Database
+
+Aplikasi menggunakan enam tabel utama:
+
+| No. | Nama Tabel | Fungsi |
+|---|---|---|
+| 1 | users | Menyimpan data pengguna dan peran |
+| 2 | projects | Menyimpan data proyek |
+| 3 | project_members | Menyimpan hubungan anggota dengan proyek |
+| 4 | tasks | Menyimpan data tugas |
+| 5 | task_updates | Menyimpan riwayat perubahan progres tugas |
+| 6 | comments | Menyimpan komentar pada tugas |
+
+### Relasi Database
+
+Relasi Eloquent digunakan untuk menghubungkan data antarmodel, antara lain:
+
+- User memiliki banyak proyek melalui relasi anggota proyek.
+- Project memiliki banyak anggota.
+- Project memiliki banyak tugas.
+- Task dimiliki oleh sebuah Project.
+- Task memiliki banyak riwayat perubahan progres.
+- Task memiliki banyak komentar.
+- Comment berhubungan dengan User sebagai penulis komentar.
+
+## Penerapan 14 Konsep PBO
+
+Berikut pemetaan penerapan konsep Pemrograman Berorientasi Objek dalam aplikasi:
+
+| No. | Konsep | Implementasi |
+|---|---|---|
+| 1 | Class dan Object | Kelas domain seperti ProjectTask, DevelopmentTask, DesignTask, TaskDeadline, dan TaskPriority |
+| 2 | Properties dan Methods | Properti dan method pada kelas-kelas domain |
+| 3 | Constructor | Constructor pada ProjectTask dan TaskDeadline |
+| 4 | Encapsulation | Penggunaan properti protected/private serta getter dan setter |
+| 5 | Inheritance | DevelopmentTask dan DesignTask mewarisi ProjectTask |
+| 6 | Polymorphism | Implementasi method abstrak yang berbeda pada DevelopmentTask dan DesignTask |
+| 7 | Abstract Class | ProjectTask sebagai kelas abstrak |
+| 8 | Interface | ProgressTracker sebagai kontrak perilaku pemantauan progres |
+| 9 | Trait dan Static | TracksProgress sebagai trait dan method static pada TaskPriority |
+| 10 | Exception Handling | InvalidProgressException dan penanganan try-catch pada TaskController |
+| 11 | Object dan Database Relationship | Relasi antarmodel menggunakan Eloquent ORM |
+| 12 | MVC dan Service Layer | Pemisahan tanggung jawab Model, View, Controller, dan Service |
+| 13 | Testing | Unit Test dan Feature Test menggunakan PHPUnit |
+| 14 | Git dan Publikasi | Penggunaan Git, commit, push, repository GitHub, dan dokumentasi proyek |
+
+### Kelas Domain
+
+Lima kelas domain yang digunakan dalam aplikasi:
+
+1. **ProjectTask**
+   - Lokasi: `app/Domain/Tasks/ProjectTask.php`
+   - Berfungsi sebagai abstract class untuk mendefinisikan struktur dasar tugas proyek.
+   - Menyediakan constructor, properti, getter, setter, dan validasi progres.
+
+2. **DevelopmentTask**
+   - Lokasi: `app/Domain/Tasks/DevelopmentTask.php`
+   - Turunan dari ProjectTask.
+   - Merepresentasikan tugas pengembangan.
+
+3. **DesignTask**
+   - Lokasi: `app/Domain/Tasks/DesignTask.php`
+   - Turunan dari ProjectTask.
+   - Merepresentasikan tugas perancangan UI/UX.
+
+4. **TaskDeadline**
+   - Lokasi: `app/Domain/Tasks/TaskDeadline.php`
+   - Mengelola aturan bisnis tenggat waktu tugas.
+   - Memeriksa keterlambatan dan menghitung sisa hari menuju deadline.
+
+5. **TaskPriority**
+   - Lokasi: `app/Domain/Support/TaskPriority.php`
+   - Mengelola pilihan prioritas dan label prioritas tugas menggunakan method static.
+
+### Interface, Trait, dan Exception
+
+- Interface: `app/Contracts/ProgressTracker.php`
+- Trait: `app/Traits/TracksProgress.php`
+- Custom Exception: `app/Exceptions/InvalidProgressException.php`
+
+### Service Layer
+
+Logika bisnis aplikasi dipisahkan ke dalam beberapa service:
+
+- `app/Services/TaskProgressService.php`
+  - Mengelola perubahan progres tugas dan pencatatan riwayatnya.
+
+- `app/Services/ProjectProgressService.php`
+  - Menghitung progres keseluruhan proyek.
+
+- `app/Services/ProjectHealthService.php`
+  - Menganalisis kondisi kesehatan proyek berdasarkan progres, jadwal, dan tugas yang terlambat.
+  - Menggunakan TaskDeadline untuk memeriksa keterlambatan tugas.
+
+## Persyaratan Sistem
+
+Untuk menjalankan aplikasi, perangkat perlu memiliki:
+
+- PHP minimal 8.2.
+- Composer.
+- MySQL.
+- Web browser.
+- Git.
+
+XAMPP dapat digunakan untuk menjalankan Apache dan MySQL pada lingkungan pengembangan lokal.
+
+## Cara Instalasi dan Menjalankan Aplikasi
+
+### 1. Clone Repository
+
+```bash
+git clone https://github.com/DaffaPratamaMahendra/pbo-laravel-31-proyek.git
+```
+
+### 2. Masuk ke Folder Proyek
+
+```bash
+cd pbo-laravel-31-proyek
+```
+
+### 3. Install Dependency
+
+```bash
+composer install
+```
+
+### 4. Membuat File Environment
+
+Pada Windows PowerShell:
+
+```powershell
+Copy-Item .env.example .env
+```
+
+### 5. Membuat Application Key
+
+```bash
+php artisan key:generate
+```
+
+### 6. Membuat Database
+
+Buat database MySQL dengan nama:
+
+```text
+db_manajemen_proyek
+```
+
+### 7. Konfigurasi Database
+
+Sesuaikan konfigurasi pada file `.env`:
+
+```env
+DB_CONNECTION=mysql
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_DATABASE=db_manajemen_proyek
+DB_USERNAME=root
+DB_PASSWORD=
+```
+
+Sesuaikan username dan password dengan konfigurasi MySQL pada perangkat masing-masing.
+
+### 8. Menjalankan Migration
+
+```bash
+php artisan migrate
+```
+
+### 9. Membuat Akun Pengguna
+
+Buat akun Admin dan User melalui mekanisme pengelolaan pengguna aplikasi atau database.
+
+Pastikan akun Admin menggunakan role `admin` dan akun anggota menggunakan role `user`.
+
+### 10. Menjalankan Aplikasi
+
+```bash
+php artisan serve
+```
+
+### 11. Membuka Aplikasi
+
+Buka browser dan kunjungi:
+
+```text
+http://127.0.0.1:8000
+```
+
+## Pengujian Otomatis
+
+Pengujian aplikasi dilakukan menggunakan PHPUnit melalui perintah:
+
+```bash
+php artisan test
+```
+
+### Hasil Pengujian Terakhir
+
+| Jenis Pengujian | Jumlah Pengujian | Hasil |
+|---|---:|---|
+| Unit Test | 10 | Passed |
+| Feature Test | 18 | Passed |
+| Total | 28 | Passed |
+
+Jumlah assertions berhasil: **52**
+
+Pengujian mencakup:
+
+- Kategori tugas Development dan Design.
+- Perubahan dan validasi progres.
+- Status tugas selesai.
+- Label prioritas tugas.
+- Pemeriksaan tenggat waktu.
+- Autentikasi dan logout.
+- Pembatasan hak akses Admin dan User.
+- Akses proyek dan laporan.
+- Pembatasan akses tugas.
+- Keamanan perubahan progres tugas.
+
+Seluruh 28 pengujian berhasil dijalankan tanpa kegagalan pada pengujian terakhir.
+
+## Repository GitHub
+
+Source code aplikasi dapat diakses melalui repository berikut:
+
+[https://github.com/DaffaPratamaMahendra/pbo-laravel-31-proyek](https://github.com/DaffaPratamaMahendra/pbo-laravel-31-proyek)
+
+## Dokumentasi Tampilan Aplikasi
+
+Bagian ini digunakan untuk menampilkan screenshot hasil implementasi aplikasi.
+
+Screenshot yang akan ditambahkan:
+
+1. Halaman Login.
+2. Dashboard Admin.
+3. Dashboard User.
+4. Halaman Manajemen Proyek.
+5. Halaman Detail Proyek.
+6. Halaman Manajemen Tugas.
+7. Halaman Detail Tugas.
+8. Halaman Manajemen Anggota Tim.
+9. Halaman Laporan Proyek.
+
+## Video Presentasi
+
+Video presentasi tugas besar akan ditambahkan setelah proses perekaman dan publikasi selesai.
+
+**Link YouTube:** Akan ditambahkan.
+
+---
+
+**Tugas Besar Praktikum Pemrograman Berorientasi Objek (PBO)**
+
+Dikembangkan oleh Daffa Pratama Mahendra.

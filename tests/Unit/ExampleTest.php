@@ -7,6 +7,8 @@ use App\Domain\Tasks\DesignTask;
 use App\Domain\Tasks\DevelopmentTask;
 use App\Exceptions\InvalidProgressException;
 use PHPUnit\Framework\TestCase;
+use App\Domain\Tasks\TaskDeadline;
+use Carbon\CarbonImmutable;
 
 class ExampleTest extends TestCase
 {
@@ -64,4 +66,32 @@ class ExampleTest extends TestCase
         $this->assertContains('high', $priorities);
         $this->assertContains('urgent', $priorities);
     }
+
+public function test_task_deadline_detects_overdue_task(): void
+{
+    $deadline = new TaskDeadline('2026-12-16');
+
+    $today = CarbonImmutable::parse('2026-12-17');
+
+    $this->assertTrue($deadline->isOverdue($today));
+}
+
+public function test_task_deadline_is_not_overdue_on_deadline_date(): void
+{
+    $deadline = new TaskDeadline('2026-12-17');
+
+    $today = CarbonImmutable::parse('2026-12-17');
+
+    $this->assertFalse($deadline->isOverdue($today));
+}
+
+public function test_task_deadline_calculates_remaining_days(): void
+{
+    $deadline = new TaskDeadline('2026-12-20');
+
+    $today = CarbonImmutable::parse('2026-12-17');
+
+    $this->assertEquals(3, $deadline->getDaysRemaining($today));
+}
+
 }
