@@ -326,21 +326,23 @@ Source code aplikasi dapat diakses melalui repository berikut:
 
 [https://github.com/DaffaPratamaMahendra/pbo-laravel-31-proyek](https://github.com/DaffaPratamaMahendra/pbo-laravel-31-proyek)
 
-## Dokumentasi Tampilan Aplikasi
 
-Bagian ini digunakan untuk menampilkan screenshot hasil implementasi aplikasi.
+## Screenshot Tampilan Aplikasi
 
-Screenshot yang akan ditambahkan:
+### 1. Halaman Login
+![Halaman Login](screenshots/login.png)
 
-1. Halaman Login.
-2. Dashboard Admin.
-3. Dashboard User.
-4. Halaman Manajemen Proyek.
-5. Halaman Detail Proyek.
-6. Halaman Manajemen Tugas.
-7. Halaman Detail Tugas.
-8. Halaman Manajemen Anggota Tim.
-9. Halaman Laporan Proyek.
+### 2. Manajemen Proyek
+![Manajemen Proyek](screenshots/ManajemenProyek.png)
+
+### 3. Manajemen Anggota Tim
+![Manajemen Anggota Tim](screenshots/ManajemenAnggotaTim.png)
+
+### 4. Manajemen Tugas
+![Manajemen Tugas](screenshots/ManajemenTugas.png)
+
+### 5. Laporan Proyek
+![Laporan Proyek](screenshots/LaporanProyek.png)
 
 ## Video Demonstrasi
 
