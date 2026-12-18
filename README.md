@@ -342,13 +342,15 @@ Screenshot yang akan ditambahkan:
 8. Halaman Manajemen Anggota Tim.
 9. Halaman Laporan Proyek.
 
-## Video Presentasi
+## Video Demonstrasi
 
-Video presentasi tugas besar akan ditambahkan setelah proses perekaman dan publikasi selesai.
+Video demonstrasi ini dibuat sebagai dokumentasi Tugas Besar Praktikum Pemrograman Berorientasi Objek (PBO) menggunakan Laravel.
 
-**Link YouTube:** Akan ditambahkan.
+**Link Video YouTube:**
 
----
+[Video Demonstrasi Sistem Manajemen Proyek](https://youtu.be/jtFK4V_5QZ8)
+
+**Visibilitas:** Unlisted (Tidak Publik).
 
 **Tugas Besar Praktikum Pemrograman Berorientasi Objek (PBO)**
 
